@@ -1,0 +1,26 @@
+Contest: Best AI Video Formula for Animation — Lock Character, Sound & Quality
+Slug: u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804
+Gate: one entry, 1-1000 characters, written to /output/entry.txt
+Deadline (CST): 2026-12-08 00:30 | Prize: $2 | Fee: none (entryFeeUsd=null, verified live)
+
+1. FORMULA: One-Character 2D Animation Short (8s clips, repeatable daily).
+CHARACTER LOCK: one character sheet (front/side/back, palette hexes, 3 expressions) + fixed seed 42 + same reference image in every prompt; never re-describe the character, always attach the sheet.
+PROMPT TEMPLATE: '[SHEET] + [one-sentence scene] + [one action] + flat 2D cartoon, thick outline, [palette], static camera, 24fps, no text, no watermark.'
+WORKFLOW: 1) 5-beat script; 2) still per beat; 3) image-to-video 8s, 720p, motion 5; 4) stitch, cut on action; 5) QC: same face every clip or re-roll that clip only.
+SOUND LOCK: one voice per character (fixed voice ID, stability 0.5); SFX from one library; music -24dB under dialogue; same intro sting every episode.
+QUALITY LOCK: 1080x1920, one style tag in every prompt, motion 4-6, push-in only; reject clips with morphing hands or drifting colours. (877 chars) -> CHOSEN
+   -> CHOSEN. Covers all three locks explicitly (character sheet + seed + reference; one voice + music bed; resolution + style tag + motion range), names concrete tools/settings, and gives a QC rule a creator can rerun tomorrow.
+2. FORMULA: 60s Talking-Head Explainer.
+CHARACTER LOCK: same presenter photo + fixed seed 7 + identical framing prompt every shot; one outfit, one background.
+PROMPT TEMPLATE: '[PRESENTER] + [one point] + medium shot, eye-level, soft key light, 24fps.'
+WORKFLOW: 1) script in 3 points; 2) record voice first; 3) generate B-roll per point; 4) cut voice to picture; 5) QC: lip-sync drift under 2 frames.
+SOUND LOCK: one narrator voice (fixed ID, stability 0.6); room tone under everything; music -28dB, fades only.
+QUALITY LOCK: 1920x1080, one grade preset, no jump cuts wider than 10%. (581 chars)
+   -> Repeatable and clear, but a talking head is the easy case; the judge rewards the formula that solves the hard problem — keeping a drawn character identical across scenes — which the animation formula does.
+3. FORMULA: 15s Looping Product Spot.
+CHARACTER LOCK: product hero shot fixed (angle, light, scale); mascot sheet + seed 11 + same reference each scene.
+PROMPT TEMPLATE: '[PRODUCT] + [one benefit] + clean studio, soft shadow, 30fps, loop-safe.'
+WORKFLOW: 1) one benefit per spot; 2) 3 angles of the product; 3) 5s clips, crossfade on the loop point; 4) QC: loop seam invisible.
+SOUND LOCK: one sting + one pop per cut, same levels every spot; no voiceover.
+QUALITY LOCK: 1080x1080, one palette, motion 3-5, no text in frame. (521 chars)
+   -> Tight and commercial, but it locks the product, not a character, and the brief's character lock is the centre of the contest; the animation formula answers the brief head-on.
